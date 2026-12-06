@@ -24,7 +24,7 @@
     "jsonwebtoken": "^9.0.2",
     "jspdf": "^4.2.1",
     "lucide-react": "^0.541.0",
-    "mongoose": "^8.24.7",
+    "mongoose": "^8.24.10",
     "node": "^23.9.0",
     "react": "^19.0.0",
     "react-calendar": "^5.1.0",
